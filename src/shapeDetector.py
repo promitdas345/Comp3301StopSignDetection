@@ -21,10 +21,22 @@ plt.show()
 
 contours, _ = cv.findContours(mask, cv.RETR_EXTERNAL, cv.CHAIN_APPROX_SIMPLE)
 
-for contour in contours:
-    x,y, w, h = cv.boundingRect(contour)
-    cv.rectangle(rgb, (x,y), (x+w, y+h), (0,255,0), 2)
 
+
+
+#remove bounding boxes that are too small to be a stop sign and adding shape detection
+for contour in contours:
+    area = cv.contourArea(contour)
+    if(area < 700):
+        continue
+    perimeter = cv.arcLength(contour,True)
+    approx = cv.approxPolyDP(contour, 0.02*perimeter,True)
+    if(len(approx)!= 8):
+        continue
+    x,y,w,h = cv.boundingRect(contour)
+    
+    cv.rectangle(rgb, (x,y), (x+w,y+h), (0, 255,0), 2)
 
 plt.imshow(rgb)
 plt.show()
+
