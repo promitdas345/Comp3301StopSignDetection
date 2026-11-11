@@ -19,10 +19,14 @@ plt.axis('off')
 plt.show()
 
 
-contours, _ = cv.findContours(mask, cv.RETR_EXTERNAL, cv.CHAIN_APPROX_SIMPLE)
 
-
-
+# morphological cleanup
+kernel = np.ones((3,3), np.uint8)
+cleaned = cv.morphologyEx(mask, cv.MORPH_OPEN, kernel)
+cleaned = cv.morphologyEx(cleaned, cv.MORPH_CLOSE, kernel)
+contours, _ = cv.findContours(cleaned, cv.RETR_EXTERNAL, cv.CHAIN_APPROX_SIMPLE)
+plt.imshow(cleaned, cmap='gray')
+plt.show()
 
 #remove bounding boxes that are too small to be a stop sign and adding shape detection
 for contour in contours:

@@ -218,3 +218,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Personal experiment notes / report data
+report_notes.md
+report_notes.html
+notes_assets/
+
+
+
