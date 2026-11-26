@@ -17,7 +17,7 @@ for i, path in enumerate(files):
         cv.rectangle(rgb, (x,y), (x+w, y+h), (0,255, 0), 10)
     plt.subplot(rows, 3, i+1)
     plt.imshow(rgb)
-    plt.title(f"{path}\n{found} detections", fontsize=8)
+    plt.title(f"{path}\n{len(boxes)} detections", fontsize=8)
 
     
     plt.axis('off')
