@@ -10,6 +10,11 @@ tempCodeRunnerFile.py
 
 # Preprocessing output (large images)
 preprocess/results/
+converted/
+preprocessed/
+
+# Raw test photos (large)
+batch_convert_test_images/
 
 # Personal notes
 report_notes.md
