@@ -21,14 +21,3 @@ class BatchConvert:
 
         return converted
 
-
-if __name__ == "__main__":
-    batch = BatchConvert(
-        input_folder="Comp3301StopSignDetection/batch_convert_test_images/unconverted",
-        output_folder="Comp3301StopSignDetection/batch_convert_test_images/converted",
-        image_name="image_x",
-        output_format="png",
-    )
-
-    print(batch.convert())
-

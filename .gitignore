@@ -1,0 +1,15 @@
+__pycache__
+annotations
+batch_convert_test_images/unconverted
+converted
+converted2
+images
+preprocessed
+preprocessed2
+test_component
+test_folders
+venv
+annotations.xml
+annotations.zip
+annotations.zip
+mergeAnnotations.py

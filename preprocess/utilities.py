@@ -118,3 +118,4 @@ def rChannelBoost(image,factor=1.25):
     boost = image[:,:,2] * factor
     image[:,:,2] = np.clip(boost,0.0,1.0)
     return np.round(image * 255.0).astype(np.uint8) 
+

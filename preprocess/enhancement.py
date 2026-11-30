@@ -25,6 +25,8 @@ def denoise(image, method="median"):
         return cv2.medianBlur(image,3)
     if method == "bilateral":
         return cv2.bilateralFilter(image, d=7,sigmaColor=40,sigmaSpace=7)
+    if method == "nlmeans":
+        return cv2.fastNlMeansDenoisingColored(image,None,10,10,7,21) 
     if method == None:
         return image
     else: 
