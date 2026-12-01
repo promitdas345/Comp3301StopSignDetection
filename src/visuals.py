@@ -1,13 +1,21 @@
 import cv2 as cv
 import pandas as pd
 import matplotlib.pyplot as plt
+from evaluate import prf
 
 
 #1. F1 for every group and method, one bar per method
-res = pd.read_csv('results.csv')
-res.pivot(index='group', columns = 'method', values='f1').plot.bar(figsize=(10,5), ylim=(0,1), rot=0, title='F1 score by weather group')
+res = pd.read_csv('resultsSmall.csv')
+res.pivot(index='group', columns = 'method', values='f1').plot.bar(figsize=(14,5), ylim=(0,1), rot=0, title='F1 score by weather group')
 plt.tight_layout()
 plt.savefig('figures/f1.png',dpi = 200)
+
+#1b. F1 over all groups, one bar per method
+total = res.groupby('method')[['tp', 'fp', 'fn']].sum()
+total['f1'] = [prf(r.tp, r.fp, r.fn)[2] for r in total.itertuples()]
+total[['f1']].plot.bar(figsize=(10,5), ylim=(0,1), rot=0, legend=False, title='F1 score, all groups')
+plt.tight_layout()
+plt.savefig('figures/f1All.png', dpi=200)
 
 #2. Failure analysis, % of each sign's pixels that pass each rule of the red mask
 signs = pd.read_csv('signColours.csv')
