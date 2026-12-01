@@ -22,3 +22,4 @@ for i in range(len(lab)):
 
 signs = pd.DataFrame(rows, columns = ['group', 'hueOk', 'satOk', 'valOk'])
 print(signs.groupby('group').median())
+signs.to_csv('signColours.csv', index = False)
