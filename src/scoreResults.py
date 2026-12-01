@@ -1,8 +1,18 @@
+import sys
 import pandas as pd
 from evaluate import match, prf
 
-det = pd.read_csv('detections.csv')
-lab = pd.read_csv('labels/labels.csv')
+if 'small' in sys.argv:
+    DET = 'detectionsSmall.csv'
+    LAB = 'labels/labelsSmall.csv'
+    OUT = 'resultsSmall.csv'
+else:
+    DET = 'detections.csv'
+    LAB = 'labels/labels.csv'
+    OUT = 'results.csv'
+
+det = pd.read_csv(DET)
+lab = pd.read_csv(LAB)
 
 #scoring every photo
 rows = []
@@ -46,4 +56,4 @@ table['recall'] = recall
 table['f1'] = f1
 
 print(table)
-table.to_csv('results.csv', index = False)
+table.to_csv(OUT, index = False)

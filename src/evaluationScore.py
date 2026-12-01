@@ -7,8 +7,17 @@ sys.path.append('preprocess')
 from enhancement import apply_CLAHE
 from darkChannelPrior import dcp
 
-ROOT = 'images/Dataset'
+#python src/evaluationScore.py small -> runs on the shrunk copies in images/DatasetSmall
+if 'small' in sys.argv:
+    ROOT = 'images/DatasetSmall'
+    OUT = 'detectionsSmall.csv'
+else:
+    ROOT = 'images/Dataset'
+    OUT = 'detections.csv'
+
 Groups = ['Day/Clear', 'Day/Windy', 'Day/Rainy', 'Night/Clear', 'Night/Hazy', 'Multi Sign']
+
+
 #no enhancement
 def none(img):
     return img
@@ -41,4 +50,4 @@ for group in Groups:
             print(group, path, enhancement.__name__, len(boxes), 'boxes',round((t1 - t0) * 1000), 'ms enhance', round((t2 - t1) * 1000), 'ms detect')
             rows.append([group, os.path.basename(path), enhancement.__name__, boxes, round((t1 - t0)*1000), round((t2-t1)*1000)])
 
-pd.DataFrame(rows, columns=['group', 'file', 'method', 'boxes', 'enhance_ms', 'detect_ms']).to_csv('detections.csv', index=False)
+pd.DataFrame(rows, columns=['group', 'file', 'method', 'boxes', 'enhance_ms', 'detect_ms']).to_csv(OUT, index=False)
