@@ -1,0 +1,25 @@
+group,method,tp,fp,fn,precision,recall,f1,enhance_ms,detect_ms
+Day/Clear,clahe,9,5,17,0.643,0.346,0.45,5.0,3.0
+Day/Clear,dcpM,9,18,17,0.333,0.346,0.34,147.0,4.0
+Day/Clear,median,11,14,15,0.44,0.423,0.431,1.0,4.0
+Day/Clear,none,10,10,16,0.5,0.385,0.435,0.0,4.0
+Day/Rainy,clahe,0,0,7,0.0,0.0,0.0,9.0,9.0
+Day/Rainy,dcpM,0,3,7,0.0,0.0,0.0,263.5,9.0
+Day/Rainy,median,0,5,7,0.0,0.0,0.0,1.0,9.0
+Day/Rainy,none,0,3,7,0.0,0.0,0.0,0.0,9.0
+Day/Windy,clahe,12,3,33,0.8,0.267,0.4,4.0,3.0
+Day/Windy,dcpM,18,5,27,0.783,0.4,0.529,123.0,3.0
+Day/Windy,median,16,6,29,0.727,0.356,0.478,1.0,3.0
+Day/Windy,none,16,7,29,0.696,0.356,0.471,0.0,3.0
+Multi Sign,clahe,1,1,10,0.5,0.091,0.154,6.0,7.0
+Multi Sign,dcpM,2,6,9,0.25,0.182,0.211,171.0,7.0
+Multi Sign,median,1,2,10,0.333,0.091,0.143,1.0,7.0
+Multi Sign,none,1,4,10,0.2,0.091,0.125,0.0,7.0
+Night/Clear,clahe,6,18,13,0.25,0.316,0.279,4.0,3.0
+Night/Clear,dcpM,2,13,17,0.133,0.105,0.118,123.0,3.0
+Night/Clear,median,4,7,15,0.364,0.211,0.267,1.0,3.0
+Night/Clear,none,4,12,15,0.25,0.211,0.229,0.0,4.0
+Night/Hazy,clahe,0,1,11,0.0,0.0,0.0,7.0,8.0
+Night/Hazy,dcpM,0,0,11,0.0,0.0,0.0,222.0,8.0
+Night/Hazy,median,0,1,11,0.0,0.0,0.0,1.0,8.0
+Night/Hazy,none,0,1,11,0.0,0.0,0.0,0.0,8.0

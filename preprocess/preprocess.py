@@ -1,7 +1,6 @@
 import os
-
 from darkChannelPrior import dcp
-from enhancement import apply_CLAHE, apply_Gamma, auto_gamma, denoise, grey_world, redBoost
+from enhancement import apply_CLAHE, apply_Gamma, auto_gamma, denoise, sharpen
 from utilities import load_image, resize_image, save_image
 
 
@@ -12,14 +11,17 @@ class PreprocessedImage:
         self.image = image
 
 
-def enhance_image(image):
+def enhance_image(image, clahe= False):
 
-    # enhanced = denoise(image, method="nlmeans")
-    # enhanced = apply_Gamma(enhanced, auto_gamma(enhanced))
-    # enhanced = apply_CLAHE(image, clipLimit=1.5)
-    # enhanced = grey_world(enhanced) 
+    enhanced = image
+    enhanced = apply_Gamma(enhanced, auto_gamma(enhanced))
+    enhanced = denoise(enhanced, method="bilateral")
+    enhanced = sharpen(enhanced)
+    
+    if clahe != False:
+        enhanced = apply_CLAHE(image, clipLimit=1.5)
     enhanced, _, _ = dcp(enhanced)
-    # enhanced = redBoost(enhanced)
+
     return enhanced
 
 class PreprocessPipeline:
@@ -35,10 +37,8 @@ class PreprocessPipeline:
                 continue
 
             image = resize_image(load_image(source_path))
-            enhanced = enhance_image(image)
-            output_path = save_image(
-                enhanced,
-                outp=preprocessed_dir,
+            enhanced = enhance_image(image,clahe=False)
+            output_path = save_image(enhanced,outp=preprocessed_dir,
                 out_name=os.path.splitext(image_name)[0] + "_preprocessed",
                 out_format="png",
             )

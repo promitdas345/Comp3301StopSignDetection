@@ -1,0 +1,25 @@
+group,method,f1_low,f1_high
+Day/Clear,clahe,0.178,0.362
+Day/Clear,dcpM,0.081,0.215
+Day/Clear,median,0.206,0.385
+Day/Clear,none,0.182,0.384
+Day/Rainy,clahe,0.0,0.0
+Day/Rainy,dcpM,0.0,0.0
+Day/Rainy,median,0.0,0.0
+Day/Rainy,none,0.0,0.0
+Day/Windy,clahe,0.267,0.46
+Day/Windy,dcpM,0.251,0.423
+Day/Windy,median,0.28,0.44
+Day/Windy,none,0.314,0.512
+Multi Sign,clahe,0.15,0.783
+Multi Sign,dcpM,0.2,0.636
+Multi Sign,median,0.37,0.643
+Multi Sign,none,0.476,0.667
+Night/Clear,clahe,0.026,0.146
+Night/Clear,dcpM,0.021,0.109
+Night/Clear,median,0.025,0.136
+Night/Clear,none,0.027,0.144
+Night/Hazy,clahe,0.0,0.0
+Night/Hazy,dcpM,0.0,0.0
+Night/Hazy,median,0.0,0.0
+Night/Hazy,none,0.0,0.0

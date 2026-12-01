@@ -99,21 +99,4 @@ def single_convert(input_path, output_path, output_name,output_format="png"):
     resized = resize_image(image)
     return save_image(resized, dir, name,format)
 
-#inp: bgr 
-#outp: bgr clahe applied img
-def apply_CLAHE(image):
-    lab = cv2.cvtColor(image, cv2.COLOR_BGR2LAB)
-    l,a,b = cv2.split(lab)
-    clahe = cv2.createCLAHE(clipLimit=3.0, tileGridSize=(8,8))
-    claheIMG = clahe.apply(l)
-    claheMerge = cv2.merge((claheIMG, a,b))
-    clahe = cv2.cvtColor(claheMerge, cv2.COLOR_LAB2BGR)
-    return clahe
-
-
-def rChannelBoost(image,factor=1.25):
-    image = image.astype(np.float32)/255.0
-    boost = image[:,:,2] * factor
-    image[:,:,2] = np.clip(boost,0.0,1.0)
-    return np.round(image * 255.0).astype(np.uint8) 
 

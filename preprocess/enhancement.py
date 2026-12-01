@@ -2,7 +2,7 @@ import os
 
 import cv2
 import numpy as np
-
+from darkChannelPrior import dcp
 #inp: bgr 
 #outp: bgr clahe applied img
 def apply_CLAHE(image, clipLimit=0.5, tile=8):
@@ -33,24 +33,26 @@ def denoise(image, method="median"):
         return image
     raise ValueError(f"Unsupported denoising method: {method}")
 
-# def sharpen(image, strength=1.0, sigma=1.0):
-#     blurred = cv2.GaussianBlur(image, (0, 0), sigma)
-#     return cv2.addWeighted(image, 1.0 + strength, blurred, -strength, 0)
+def sharpen(image, strength=1.0, sigma=1.0):
+     blurred = cv2.GaussianBlur(image, (3, 3), sigma)
+     return cv2.addWeighted(image, 1.0 + strength, blurred, -strength, 0)
 
 
 def test():
     project_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    read = os.path.join(project_dir, "converted", "image_converted_95_1.png")
+    read = os.path.join(project_dir, "converted", "image_converted_138_0.png")
     image = cv2.imread(read)
     if image is None:
         raise FileNotFoundError(f"Could not read test image: {read}")
     g = apply_Gamma(image, auto_gamma(image))
     r = denoise(g,"bilateral")
-    
-    
-    cv2.imshow("image",g)
-    cv2.imshow("image2",image)
+    x = sharpen(r)
+    z,_,__ = dcp(x,sourcePatch=10, topPercent=0.1,omega = 0.85, refinedPatch=40, eps=0.001, t=0.15, exSaturated=False)
+    cv2.imshow("1",image)
+    # cv2.imshow("image",g)
+    cv2.imshow("dcp",z)
     cv2.imshow("g+r",r)
+
     cv2.waitKey(0)
     cv2.destroyAllWindows()
 

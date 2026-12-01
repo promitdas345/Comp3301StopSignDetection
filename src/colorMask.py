@@ -19,7 +19,7 @@ def colorMask(bgr):
     return cv.bitwise_or(low, high)
 
 if __name__ =='__main__':
-    img = cv.imread('images/DSC07381.JPG')
+    img = cv.imread('images/sample.jpg')
     
 
     mask = colorMask(img)

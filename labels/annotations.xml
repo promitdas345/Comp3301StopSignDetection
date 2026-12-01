@@ -1,0 +1,589 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>4782079</id>
+      <size>152</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-11-30 16:37:51.314685+00:00</created>
+      <updated>2026-11-30 17:20:25.755084+00:00</updated>
+      <subset>default</subset>
+      <start_frame>1</start_frame>
+      <stop_frame>152</stop_frame>
+      <frame_filter>step=1</frame_filter>
+      <segments>
+        <segment>
+          <id>4777498</id>
+          <start>0</start>
+          <stop>151</stop>
+          <url>https://app.cvat.ai/api/jobs/4782079/dataset/export/api/jobs/4782079</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>coffeelake</username>
+        <email>atamim@mun.ca</email>
+      </owner>
+      <assignee>
+        <username>zfahami</username>
+        <email>zfahami@mun.ca</email>
+      </assignee>
+      <labels>
+        <label>
+          <name>Stop Sign</name>
+          <color>#24b353</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-11-30 17:20:51.123354+00:00</dumped>
+  </meta>
+  <image id="1" name="converted/image_converted_1.png" width="1333" height="1000">
+  </image>
+  <image id="2" name="converted/image_converted_2.png" width="1333" height="1000">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="1005.04" ytl="494.28" xbr="1060.71" ybr="542.26" z_order="0">
+    </box>
+  </image>
+  <image id="3" name="converted/image_converted_3.png" width="1333" height="1000">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="688.32" ytl="492.49" xbr="717.01" ybr="564.35" z_order="0">
+    </box>
+  </image>
+  <image id="4" name="converted/image_converted_4.png" width="1920" height="1080">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="310.37" ytl="33.21" xbr="478.72" ybr="257.68" z_order="0">
+    </box>
+  </image>
+  <image id="5" name="converted/image_converted_5.png" width="1920" height="1080">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="189.94" ytl="81.69" xbr="365.38" ybr="288.61" z_order="0">
+    </box>
+  </image>
+  <image id="6" name="converted/image_converted_6.png" width="1920" height="1080">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="376.54" ytl="29.42" xbr="530.54" ybr="252.49" z_order="0">
+    </box>
+  </image>
+  <image id="7" name="converted/image_converted_7.png" width="1333" height="1000">
+  </image>
+  <image id="8" name="converted/image_converted_8.png" width="1920" height="1080">
+  </image>
+  <image id="9" name="converted/image_converted_9.png" width="1920" height="1080">
+  </image>
+  <image id="10" name="converted/image_converted_10.png" width="1920" height="1080">
+  </image>
+  <image id="11" name="converted/image_converted_11.png" width="1920" height="1080">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="191.18" ytl="392.50" xbr="308.11" ybr="499.70" z_order="0">
+    </box>
+  </image>
+  <image id="12" name="converted/image_converted_12.png" width="1920" height="1080">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="210.02" ytl="386.66" xbr="332.15" ybr="494.50" z_order="0">
+    </box>
+  </image>
+  <image id="13" name="converted/image_converted_13.png" width="1920" height="1080">
+  </image>
+  <image id="14" name="converted/image_converted_14.png" width="1333" height="1000">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="640.79" ytl="408.66" xbr="721.06" ybr="483.66" z_order="0">
+    </box>
+  </image>
+  <image id="15" name="converted/image_converted_15.png" width="1333" height="1000">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="659.06" ytl="330.31" xbr="821.17" ybr="483.84" z_order="0">
+    </box>
+  </image>
+  <image id="16" name="converted/image_converted_16.png" width="1333" height="1000">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="500.16" ytl="188.60" xbr="667.65" ybr="352.86" z_order="0">
+    </box>
+  </image>
+  <image id="17" name="converted/image_converted_17.png" width="1333" height="1000">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="797.55" ytl="288.44" xbr="971.48" ybr="454.85" z_order="0">
+    </box>
+  </image>
+  <image id="18" name="converted/image_converted_18.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="598.07" ytl="280.01" xbr="657.72" ybr="345.23" z_order="0">
+    </box>
+  </image>
+  <image id="19" name="converted/image_converted_19.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="512.97" ytl="287.97" xbr="577.39" ybr="353.19" z_order="0">
+    </box>
+  </image>
+  <image id="20" name="converted/image_converted_20.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="559.10" ytl="257.75" xbr="641.82" ybr="337.28" z_order="0">
+    </box>
+  </image>
+  <image id="21" name="converted/image_converted_21.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="891.85" ytl="570.59" xbr="1033.30" ybr="705.27" z_order="0">
+    </box>
+  </image>
+  <image id="22" name="converted/image_converted_22.png" width="1200" height="800">
+  </image>
+  <image id="23" name="converted/image_converted_23.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="600.48" ytl="351.07" xbr="703.68" ybr="436.00" z_order="0">
+    </box>
+  </image>
+  <image id="24" name="converted/image_converted_24.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="535.34" ytl="245.61" xbr="616.56" ybr="348.60" z_order="0">
+    </box>
+  </image>
+  <image id="25" name="converted/image_converted_25.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="549.31" ytl="247.40" xbr="632.00" ybr="352.44" z_order="0">
+    </box>
+  </image>
+  <image id="26" name="converted/image_converted_26.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="564.68" ytl="269.53" xbr="637.40" ybr="369.08" z_order="0">
+    </box>
+  </image>
+  <image id="27" name="converted/image_converted_27.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="505.73" ytl="207.33" xbr="588.73" ybr="318.80" z_order="0">
+    </box>
+  </image>
+  <image id="28" name="converted/image_converted_28.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="535.27" ytl="686.94" xbr="650.67" ybr="800.00" z_order="0">
+    </box>
+  </image>
+  <image id="29" name="converted/image_converted_29.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="559.09" ytl="537.72" xbr="670.57" ybr="655.90" z_order="0">
+    </box>
+  </image>
+  <image id="30" name="converted/image_converted_30.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="538.35" ytl="334.63" xbr="586.02" ybr="418.31" z_order="0">
+    </box>
+  </image>
+  <image id="31" name="converted/image_converted_31.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="544.94" ytl="336.15" xbr="591.09" ybr="416.78" z_order="0">
+    </box>
+  </image>
+  <image id="32" name="converted/image_converted_32.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="746.14" ytl="173.60" xbr="794.24" ybr="255.58" z_order="0">
+    </box>
+  </image>
+  <image id="33" name="converted/image_converted_33.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="601.19" ytl="456.54" xbr="614.49" ybr="470.50" z_order="0">
+    </box>
+  </image>
+  <image id="34" name="converted/image_converted_34.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="831.07" ytl="375.24" xbr="860.65" ybr="450.82" z_order="0">
+    </box>
+    <box label="Stop Sign" source="manual" occluded="0" xtl="456.57" ytl="504.91" xbr="478.81" ybr="525.70" z_order="0">
+    </box>
+  </image>
+  <image id="35" name="converted/image_converted_35.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="571.14" ytl="422.43" xbr="596.05" ybr="448.34" z_order="0">
+    </box>
+    <box label="Stop Sign" source="manual" occluded="0" xtl="684.73" ytl="259.53" xbr="726.57" ybr="359.16" z_order="0">
+    </box>
+  </image>
+  <image id="36" name="converted/image_converted_36.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="480.47" ytl="479.23" xbr="501.39" ybr="501.64" z_order="0">
+    </box>
+    <box label="Stop Sign" source="manual" occluded="0" xtl="594.06" ytl="310.84" xbr="636.40" ybr="407.49" z_order="0">
+    </box>
+  </image>
+  <image id="37" name="converted/image_converted_37.png" width="1200" height="800">
+  </image>
+  <image id="38" name="converted/image_converted_38.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="512.91" ytl="521.75" xbr="549.36" ybr="594.65" z_order="0">
+    </box>
+    <box label="Stop Sign" source="manual" occluded="0" xtl="707.00" ytl="151.80" xbr="1019.55" ybr="469.81" z_order="0">
+    </box>
+  </image>
+  <image id="39" name="converted/image_converted_39.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="753.47" ytl="177.31" xbr="1047.80" ybr="467.08" z_order="0">
+    </box>
+    <box label="Stop Sign" source="manual" occluded="0" xtl="594.01" ytl="515.37" xbr="627.73" ybr="587.36" z_order="0">
+    </box>
+  </image>
+  <image id="40" name="converted/image_converted_40.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="881.96" ytl="520.81" xbr="1089.71" ybr="730.42" z_order="0">
+    </box>
+    <box label="Stop Sign" source="manual" occluded="0" xtl="777.18" ytl="534.82" xbr="839.38" ybr="563.92" z_order="0">
+    </box>
+  </image>
+  <image id="41" name="converted/image_converted_41.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="660.30" ytl="348.13" xbr="736.29" ybr="383.83" z_order="0">
+    </box>
+    <box label="Stop Sign" source="manual" occluded="0" xtl="874.47" ytl="401.10" xbr="1196.89" ybr="731.57" z_order="0">
+    </box>
+  </image>
+  <image id="42" name="converted/image_converted_42.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="698.16" ytl="336.31" xbr="1142.76" ybr="773.85" z_order="0">
+    </box>
+    <box label="Stop Sign" source="manual" occluded="0" xtl="497.04" ytl="283.38" xbr="572.90" ybr="325.73" z_order="0">
+    </box>
+  </image>
+  <image id="43" name="converted/image_converted_43.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="793.43" ytl="433.35" xbr="1197.45" ybr="791.49" z_order="0">
+    </box>
+    <box label="Stop Sign" source="manual" occluded="0" xtl="590.54" ytl="382.18" xbr="666.41" ybr="421.00" z_order="0">
+    </box>
+  </image>
+  <image id="44" name="converted/image_converted_44.png" width="1200" height="800">
+  </image>
+  <image id="45" name="converted/image_converted_45.png" width="1200" height="800">
+  </image>
+  <image id="46" name="converted/image_converted_46.png" width="1200" height="800">
+  </image>
+  <image id="47" name="converted/image_converted_47.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="895.76" ytl="366.31" xbr="1107.47" ybr="569.20" z_order="0">
+    </box>
+  </image>
+  <image id="48" name="converted/image_converted_48.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="78.91" ytl="461.58" xbr="299.44" ybr="682.11" z_order="0">
+    </box>
+  </image>
+  <image id="49" name="converted/image_converted_49.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="668.17" ytl="361.01" xbr="715.81" ybr="410.41" z_order="0">
+    </box>
+  </image>
+  <image id="50" name="converted/image_converted_50.png" width="1200" height="800">
+  </image>
+  <image id="51" name="converted/image_converted_51.png" width="1200" height="800">
+  </image>
+  <image id="52" name="converted/image_converted_52.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="849.73" ytl="363.98" xbr="896.41" ybr="410.99" z_order="0">
+    </box>
+  </image>
+  <image id="53" name="converted/image_converted_53.png" width="1200" height="800">
+  </image>
+  <image id="54" name="converted/image_converted_54.png" width="1200" height="800">
+  </image>
+  <image id="55" name="converted/image_converted_55.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="772.00" ytl="186.43" xbr="826.57" ybr="285.90" z_order="0">
+    </box>
+  </image>
+  <image id="56" name="converted/image_converted_56.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="760.01" ytl="230.34" xbr="807.65" ybr="325.61" z_order="0">
+    </box>
+  </image>
+  <image id="57" name="converted/image_converted_57.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="1029.25" ytl="469.55" xbr="1050.99" ybr="494.40" z_order="0">
+    </box>
+  </image>
+  <image id="58" name="converted/image_converted_58.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="857.35" ytl="413.63" xbr="883.24" ybr="442.62" z_order="0">
+    </box>
+  </image>
+  <image id="59" name="converted/image_converted_59.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="601.58" ytl="373.24" xbr="631.61" ybr="407.42" z_order="0">
+    </box>
+  </image>
+  <image id="60" name="converted/image_converted_60.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="650.25" ytl="176.50" xbr="691.67" ybr="217.92" z_order="0">
+    </box>
+  </image>
+  <image id="61" name="converted/image_converted_61.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="688.56" ytl="253.12" xbr="728.95" ybr="295.58" z_order="0">
+    </box>
+  </image>
+  <image id="62" name="converted/image_converted_62.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="893.59" ytl="333.89" xbr="958.83" ybr="401.20" z_order="0">
+    </box>
+  </image>
+  <image id="63" name="converted/image_converted_63.png" width="1200" height="800">
+  </image>
+  <image id="64" name="converted/image_converted_64.png" width="1200" height="800">
+  </image>
+  <image id="65" name="converted/image_converted_65.png" width="1200" height="800">
+  </image>
+  <image id="66" name="converted/image_converted_66.png" width="1200" height="800">
+  </image>
+  <image id="67" name="converted/image_converted_67.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="591.60" ytl="376.14" xbr="620.81" ybr="403.79" z_order="0">
+    </box>
+  </image>
+  <image id="68" name="converted/image_converted_68.png" width="1200" height="800">
+  </image>
+  <image id="69" name="converted/image_converted_69.png" width="1200" height="800">
+  </image>
+  <image id="70" name="converted/image_converted_70.png" width="1200" height="800">
+  </image>
+  <image id="71" name="converted/image_converted_71.png" width="1200" height="800">
+  </image>
+  <image id="72" name="converted/image_converted_72.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="584.10" ytl="445.90" xbr="609.90" ybr="470.10" z_order="0">
+    </box>
+  </image>
+  <image id="73" name="converted/image_converted_73.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="490.14" ytl="293.77" xbr="733.98" ybr="531.84" z_order="0">
+    </box>
+  </image>
+  <image id="74" name="converted/image_converted_74.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="575.27" ytl="296.66" xbr="731.09" ybr="449.60" z_order="0">
+    </box>
+  </image>
+  <image id="75" name="converted/image_converted_75.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="563.72" ytl="319.74" xbr="710.89" ybr="477.01" z_order="0">
+    </box>
+  </image>
+  <image id="76" name="converted/image_converted_76.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="523.32" ytl="331.28" xbr="673.38" ybr="491.44" z_order="0">
+    </box>
+  </image>
+  <image id="77" name="converted/image_converted_77.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="390.58" ytl="332.73" xbr="569.49" ybr="504.42" z_order="0">
+    </box>
+  </image>
+  <image id="78" name="converted/image_converted_78.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="677.71" ytl="266.36" xbr="852.29" ybr="435.17" z_order="0">
+    </box>
+  </image>
+  <image id="79" name="converted/image_converted_79.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="560.84" ytl="308.20" xbr="722.43" ybr="466.91" z_order="0">
+    </box>
+  </image>
+  <image id="80" name="converted/image_converted_80.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="565.02" ytl="273.57" xbr="735.42" ybr="443.82" z_order="0">
+    </box>
+  </image>
+  <image id="81" name="converted/image_converted_81.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="568.57" ytl="380.76" xbr="615.77" ybr="430.28" z_order="0">
+    </box>
+  </image>
+  <image id="82" name="converted/image_converted_82.png" width="1200" height="800">
+  </image>
+  <image id="83" name="converted/image_converted_83.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="595.92" ytl="345.36" xbr="642.75" ybr="396.95" z_order="0">
+    </box>
+  </image>
+  <image id="84" name="converted/image_converted_84.png" width="1200" height="800">
+  </image>
+  <image id="85" name="converted/image_converted_85.png" width="1200" height="800">
+  </image>
+  <image id="86" name="converted/image_converted_86.png" width="1200" height="800">
+  </image>
+  <image id="87" name="converted/image_converted_87.png" width="1200" height="800">
+  </image>
+  <image id="88" name="converted/image_converted_88.png" width="1200" height="800">
+  </image>
+  <image id="89" name="converted/image_converted_89.png" width="1200" height="800">
+  </image>
+  <image id="90" name="converted/image_converted_90.png" width="1200" height="800">
+  </image>
+  <image id="91" name="converted/image_converted_91.png" width="1200" height="800">
+  </image>
+  <image id="92" name="converted/image_converted_92.png" width="1200" height="800">
+  </image>
+  <image id="93" name="converted/image_converted_93.png" width="1200" height="800">
+  </image>
+  <image id="94" name="converted/image_converted_94.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="628.30" ytl="430.20" xbr="684.65" ybr="497.79" z_order="0">
+    </box>
+  </image>
+  <image id="95" name="converted/image_converted_95.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="706.96" ytl="351.20" xbr="762.81" ybr="414.67" z_order="0">
+    </box>
+  </image>
+  <image id="96" name="converted/image_converted_96.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="744.73" ytl="313.97" xbr="809.53" ybr="441.93" z_order="0">
+    </box>
+  </image>
+  <image id="97" name="converted/image_converted_97.png" width="1200" height="800">
+  </image>
+  <image id="98" name="converted/image_converted_98.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="461.82" ytl="316.65" xbr="492.50" ybr="348.75" z_order="0">
+    </box>
+    <box label="Stop Sign" source="manual" occluded="0" xtl="1059.49" ytl="283.60" xbr="1085.93" ybr="310.51" z_order="0">
+    </box>
+  </image>
+  <image id="99" name="converted/image_converted_99.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="588.24" ytl="391.72" xbr="641.03" ybr="452.76" z_order="0">
+    </box>
+  </image>
+  <image id="100" name="converted/image_converted_100.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="627.28" ytl="370.28" xbr="725.71" ybr="471.45" z_order="0">
+    </box>
+  </image>
+  <image id="101" name="converted/image_converted_101.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="584.94" ytl="351.58" xbr="683.37" ybr="453.31" z_order="0">
+    </box>
+  </image>
+  <image id="102" name="converted/image_converted_102.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="558.31" ytl="22.88" xbr="1148.25" ybr="674.54" z_order="0">
+    </box>
+  </image>
+  <image id="103" name="converted/image_converted_103.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="759.65" ytl="213.74" xbr="1199.83" ybr="784.59" z_order="0">
+    </box>
+  </image>
+  <image id="104" name="converted/image_converted_104.png" width="1200" height="800">
+  </image>
+  <image id="105" name="converted/image_converted_105.png" width="1200" height="800">
+  </image>
+  <image id="106" name="converted/image_converted_106.png" width="1200" height="800">
+  </image>
+  <image id="107" name="converted/image_converted_107.png" width="1200" height="800">
+  </image>
+  <image id="108" name="converted/image_converted_108.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="514.70" ytl="429.44" xbr="750.56" ybr="687.27" z_order="0">
+    </box>
+  </image>
+  <image id="109" name="converted/image_converted_109.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="472.90" ytl="462.73" xbr="705.81" ybr="715.57" z_order="0">
+    </box>
+  </image>
+  <image id="110" name="converted/image_converted_110.png" width="1200" height="800">
+  </image>
+  <image id="111" name="converted/image_converted_111.png" width="1200" height="800">
+  </image>
+  <image id="112" name="converted/image_converted_112.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="444.56" ytl="121.32" xbr="951.54" ybr="585.27" z_order="0">
+    </box>
+  </image>
+  <image id="113" name="converted/image_converted_113.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="170.73" ytl="398.52" xbr="261.98" ybr="488.36" z_order="0">
+    </box>
+  </image>
+  <image id="114" name="converted/image_converted_114.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="967.81" ytl="418.02" xbr="1060.22" ybr="506.51" z_order="0">
+    </box>
+  </image>
+  <image id="115" name="converted/image_converted_115.png" width="1200" height="800">
+  </image>
+  <image id="116" name="converted/image_converted_116.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="693.93" ytl="434.88" xbr="840.61" ybr="597.35" z_order="0">
+    </box>
+  </image>
+  <image id="117" name="converted/image_converted_117.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="174.16" ytl="529.69" xbr="334.27" ybr="697.74" z_order="0">
+    </box>
+  </image>
+  <image id="118" name="converted/image_converted_118.png" width="1200" height="800">
+  </image>
+  <image id="119" name="converted/image_converted_119.png" width="1200" height="800">
+  </image>
+  <image id="120" name="converted/image_converted_120.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="609.35" ytl="437.84" xbr="629.75" ybr="458.24" z_order="0">
+    </box>
+  </image>
+  <image id="121" name="converted/image_converted_121.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="744.16" ytl="360.97" xbr="768.51" ybr="385.20" z_order="0">
+    </box>
+  </image>
+  <image id="122" name="converted/image_converted_122.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="607.03" ytl="503.18" xbr="632.34" ybr="528.65" z_order="0">
+    </box>
+  </image>
+  <image id="123" name="converted/image_converted_123.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="658.07" ytl="389.93" xbr="684.24" ybr="415.41" z_order="0">
+    </box>
+  </image>
+  <image id="124" name="converted/image_converted_124.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="750.27" ytl="439.98" xbr="784.76" ybr="475.09" z_order="0">
+    </box>
+  </image>
+  <image id="125" name="converted/image_converted_125.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="591.33" ytl="369.29" xbr="652.01" ybr="439.13" z_order="0">
+    </box>
+  </image>
+  <image id="126" name="converted/image_converted_126.png" width="1200" height="800">
+  </image>
+  <image id="127" name="converted/image_converted_127.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="422.68" ytl="207.92" xbr="799.18" ybr="623.93" z_order="0">
+    </box>
+  </image>
+  <image id="128" name="converted/image_converted_128.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="254.20" ytl="255.76" xbr="636.93" ybr="679.05" z_order="0">
+    </box>
+  </image>
+  <image id="129" name="converted/image_converted_129.png" width="1200" height="800">
+  </image>
+  <image id="130" name="converted/image_converted_130.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="552.82" ytl="403.31" xbr="602.68" ybr="457.85" z_order="0">
+    </box>
+  </image>
+  <image id="131" name="converted/image_converted_131.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="245.22" ytl="440.42" xbr="295.50" ybr="496.33" z_order="0">
+    </box>
+  </image>
+  <image id="132" name="converted/image_converted_132.png" width="1200" height="800">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="534.44" ytl="294.72" xbr="862.47" ybr="633.97" z_order="0">
+    </box>
+  </image>
+  <image id="133" name="converted/image_converted_133.png" width="1200" height="800">
+  </image>
+  <image id="134" name="converted/image_converted_134.png" width="1616" height="1080">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="1272.65" ytl="456.47" xbr="1372.97" ybr="558.17" z_order="0">
+    </box>
+  </image>
+  <image id="135" name="converted/image_converted_135.png" width="1616" height="1080">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="1089.61" ytl="250.77" xbr="1480.43" ybr="620.88" z_order="0">
+    </box>
+  </image>
+  <image id="136" name="converted/image_converted_136.png" width="1616" height="1080">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="649.61" ytl="341.36" xbr="1027.49" ybr="716.65" z_order="0">
+    </box>
+  </image>
+  <image id="137" name="converted/image_converted_137.png" width="1616" height="1080">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="714.32" ytl="416.42" xbr="1006.79" ybr="685.59" z_order="0">
+    </box>
+  </image>
+  <image id="138" name="converted/image_converted_138.png" width="1616" height="1080">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="978.32" ytl="447.47" xbr="1250.08" ybr="711.47" z_order="0">
+    </box>
+  </image>
+  <image id="139" name="converted/image_converted_139.png" width="1616" height="1080">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="829.16" ytl="392.75" xbr="1083.27" ybr="652.27" z_order="0">
+    </box>
+  </image>
+  <image id="140" name="converted/image_converted_140.png" width="1616" height="1080">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="873.93" ytl="438.69" xbr="1263.80" ybr="828.57" z_order="0">
+    </box>
+  </image>
+  <image id="141" name="converted/image_converted_141.png" width="856" height="1142">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="538.43" ytl="577.87" xbr="573.09" ybr="619.69" z_order="0">
+    </box>
+    <box label="Stop Sign" source="manual" occluded="0" xtl="324.83" ytl="536.65" xbr="341.95" ybr="553.77" z_order="0">
+    </box>
+  </image>
+  <image id="142" name="converted/image_converted_142.png" width="1008" height="1344">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="722.40" ytl="771.40" xbr="795.90" ybr="862.06" z_order="0">
+    </box>
+    <box label="Stop Sign" source="manual" occluded="0" xtl="220.17" ytl="661.53" xbr="259.90" ybr="701.26" z_order="0">
+    </box>
+  </image>
+  <image id="143" name="converted/image_converted_143.png" width="1008" height="1344">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="971.03" ytl="775.30" xbr="1008.00" ybr="825.46" z_order="0">
+    </box>
+    <box label="Stop Sign" source="manual" occluded="0" xtl="690.73" ytl="716.90" xbr="710.90" ybr="736.43" z_order="0">
+    </box>
+    <box label="Stop Sign" source="manual" occluded="0" xtl="301.34" ytl="720.42" xbr="328.14" ybr="746.79" z_order="0">
+    </box>
+  </image>
+  <image id="144" name="converted/image_converted_144.png" width="1008" height="1344">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="542.73" ytl="769.94" xbr="574.27" ybr="822.41" z_order="0">
+    </box>
+    <box label="Stop Sign" source="manual" occluded="0" xtl="658.28" ytl="737.82" xbr="701.01" ybr="789.72" z_order="0">
+    </box>
+  </image>
+  <image id="145" name="converted/image_converted_145.png" width="1008" height="1344">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="478.01" ytl="705.74" xbr="530.10" ybr="791.82" z_order="0">
+    </box>
+    <box label="Stop Sign" source="manual" occluded="0" xtl="666.98" ytl="655.59" xbr="732.02" ybr="740.37" z_order="0">
+    </box>
+  </image>
+  <image id="146" name="converted/image_converted_146.png" width="1024" height="1360">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="300.65" ytl="365.99" xbr="476.28" ybr="550.06" z_order="0">
+    </box>
+  </image>
+  <image id="147" name="converted/image_converted_147.png" width="1024" height="1360">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="388.85" ytl="444.99" xbr="496.98" ybr="556.19" z_order="0">
+    </box>
+  </image>
+  <image id="148" name="converted/image_converted_148.png" width="1024" height="1360">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="430.26" ytl="421.21" xbr="513.86" ybr="511.71" z_order="0">
+    </box>
+  </image>
+  <image id="149" name="converted/image_converted_149.png" width="1024" height="1360">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="450.97" ytl="415.84" xbr="576.74" ybr="546.22" z_order="0">
+    </box>
+  </image>
+  <image id="150" name="converted/image_converted_150.png" width="1024" height="1360">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="475.51" ytl="422.75" xbr="602.05" ybr="553.89" z_order="0">
+    </box>
+  </image>
+  <image id="151" name="converted/image_converted_151.png" width="181" height="278">
+  </image>
+  <image id="152" name="converted/image_converted_152.png" width="1024" height="1360">
+    <box label="Stop Sign" source="manual" occluded="0" xtl="387.12" ytl="447.06" xbr="495.02" ybr="558.39" z_order="0">
+    </box>
+  </image>
+</annotations>
