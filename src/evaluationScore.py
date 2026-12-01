@@ -8,8 +8,7 @@ from enhancement import apply_CLAHE
 from darkChannelPrior import dcp
 
 ROOT = 'images/Dataset'
-Groups = ['Day/Clear', 'Day/Windy', 'Night/Clear', 'Multi Sign']
-
+Groups = ['Day/Clear', 'Day/Windy', 'Day/Rainy', 'Night/Clear', 'Night/Hazy', 'Multi Sign']
 #no enhancement
 def none(img):
     return img
