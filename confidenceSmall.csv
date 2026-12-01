@@ -1,25 +1,49 @@
 group,method,f1_low,f1_high
+Day/Clear,bilateral,0.308,0.6
 Day/Clear,clahe,0.235,0.638
 Day/Clear,dcpM,0.172,0.508
+Day/Clear,gamma,0.176,0.571
 Day/Clear,median,0.281,0.571
 Day/Clear,none,0.267,0.583
+Day/Clear,preprocess,0.216,0.582
+Day/Clear,sharpened,0.316,0.667
+Day/Rainy,bilateral,0.0,0.0
 Day/Rainy,clahe,0.0,0.0
 Day/Rainy,dcpM,0.0,0.0
+Day/Rainy,gamma,0.0,0.0
 Day/Rainy,median,0.0,0.0
 Day/Rainy,none,0.0,0.0
+Day/Rainy,preprocess,0.0,0.0
+Day/Rainy,sharpened,0.0,0.0
+Day/Windy,bilateral,0.393,0.658
 Day/Windy,clahe,0.246,0.54
 Day/Windy,dcpM,0.393,0.667
+Day/Windy,gamma,0.317,0.593
 Day/Windy,median,0.338,0.597
 Day/Windy,none,0.333,0.595
+Day/Windy,preprocess,0.271,0.563
+Day/Windy,sharpened,0.327,0.617
+Multi Sign,bilateral,0.0,0.4
 Multi Sign,clahe,0.0,0.429
 Multi Sign,dcpM,0.0,0.4
+Multi Sign,gamma,0.0,0.471
 Multi Sign,median,0.0,0.4
 Multi Sign,none,0.0,0.333
+Multi Sign,preprocess,0.0,0.375
+Multi Sign,sharpened,0.0,0.375
+Night/Clear,bilateral,0.057,0.419
 Night/Clear,clahe,0.103,0.45
 Night/Clear,dcpM,0.0,0.279
+Night/Clear,gamma,0.0,0.364
 Night/Clear,median,0.067,0.471
 Night/Clear,none,0.054,0.424
+Night/Clear,preprocess,0.045,0.364
+Night/Clear,sharpened,0.051,0.421
+Night/Hazy,bilateral,0.0,0.0
 Night/Hazy,clahe,0.0,0.0
 Night/Hazy,dcpM,0.0,0.0
+Night/Hazy,gamma,0.0,0.0
 Night/Hazy,median,0.0,0.0
 Night/Hazy,none,0.0,0.0
+Night/Hazy,preprocess,0.0,0.0
+Night/Hazy,sharpened,0.0,0.0
