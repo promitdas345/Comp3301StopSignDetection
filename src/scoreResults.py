@@ -6,11 +6,12 @@ if 'small' in sys.argv:
     DET = 'detectionsSmall.csv'
     LAB = 'labels/labelsSmall.csv'
     OUT = 'resultsSmall.csv'
+    PHOTO = 'photoScoresSmall.csv'
 else:
     DET = 'detections.csv'
     LAB = 'labels/labels.csv'
     OUT = 'results.csv'
-
+    PHOTO = 'photoScores.csv'
 det = pd.read_csv(DET)
 lab = pd.read_csv(LAB)
 
@@ -36,6 +37,7 @@ for i in range(len(det)):
 
 #adding up the counts for each group and method
 scores = pd.DataFrame(rows, columns = ['group', 'method', 'tp', 'fp', 'fn'])
+scores.to_csv(PHOTO, index = False)
 table = scores.groupby(['group', 'method']).sum().reset_index()
 
 
