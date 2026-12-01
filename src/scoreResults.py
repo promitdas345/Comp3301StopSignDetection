@@ -55,5 +55,11 @@ table['precision'] = precision
 table['recall'] = recall
 table['f1'] = f1
 
+
+#median time per photo for each group and method
+times = det.groupby(['group', 'method'])[['enhance_ms', 'detect_ms']].median().reset_index()
+table['enhance_ms'] = times['enhance_ms']
+table['detect_ms'] = times['detect_ms']
+
 print(table)
 table.to_csv(OUT, index = False)
