@@ -11,7 +11,7 @@ class PreprocessedImage:
         self.image = image
 
 
-def enhance_image(image, clahe= False):
+def enhance_image(image, clahe= False, dcpB=False):
 
     enhanced = image
     enhanced = apply_Gamma(enhanced, auto_gamma(enhanced))
@@ -19,8 +19,9 @@ def enhance_image(image, clahe= False):
     enhanced = sharpen(enhanced)
     
     if clahe != False:
-        enhanced = apply_CLAHE(image, clipLimit=1.5)
-    enhanced, _, _ = dcp(enhanced)
+        enhanced = apply_CLAHE(image, clipLimit=2)
+    if dcpB != False:
+        enhanced, _, _ = dcp(enhanced)
 
     return enhanced
 
@@ -37,7 +38,7 @@ class PreprocessPipeline:
                 continue
 
             image = resize_image(load_image(source_path))
-            enhanced = enhance_image(image,clahe=False)
+            enhanced = enhance_image(image,clahe=False, dcp=True)
             output_path = save_image(enhanced,outp=preprocessed_dir,
                 out_name=os.path.splitext(image_name)[0] + "_preprocessed",
                 out_format="png",
