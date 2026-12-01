@@ -7,7 +7,7 @@ from pillow_heif import register_heif_opener
 
 # FORMATS = [".bmp",".dib",".jpeg",".jpg",".jp2",".jpe",
 # ".png",".pbm",".tif",".tiff",".webp",".hdr",".exr",".pic"]
-MINIMUM_SIZE = 1024
+MAXIMUM_SIZE = 1024
 register_heif_opener()
 
 #inp : str (image path)
@@ -31,25 +31,22 @@ def load_image(path):
 #inp: x y
 #outp: int <- size factor
 def calc_size_factor(height,width):
-    if height < MINIMUM_SIZE or width < MINIMUM_SIZE:
-        return 1
-    else:
-        max_dim = max(height,width)
-        return max_dim //  MINIMUM_SIZE
+    return max(1.0, max(height, width) / MAXIMUM_SIZE)
 
 #inp: np array
 #outp: np array (resized)
 def resize_image(image):
     height,width = image.shape[:2]
-    size_factor = calc_size_factor(height,width)
-
-    new_height = height // size_factor
-    new_width = width // size_factor
+    size_factor = calc_size_factor(height, width)
+    if size_factor == 1:
+        return image
+    new_height = max(1, round(height / size_factor))
+    new_width = max(1, round(width / size_factor))
     return cv2.resize(image, (new_width,new_height), interpolation=cv2.INTER_AREA)
 
 #inp: img path
 #out: image
-def save_image(image, outp=None, out_name=None,out_format="png"):
+def save_image(image, outp=None, out_name=None,out_format="png",overwrite=False):
 
     if outp:
         target_dir = outp
@@ -71,14 +68,15 @@ def save_image(image, outp=None, out_name=None,out_format="png"):
 
     counter = 0
 
-    while os.path.exists(path):
-        path = os.path.join(target_dir,f"{base}_{counter}.{ext}")
-        counter +=1
+    if not overwrite:
+        while os.path.exists(path):
+            path = os.path.join(target_dir,f"{base}_{counter}.{ext}")
+            counter +=1
 
     result = cv2.imwrite(path,image)
 
     if not result:
-        print(f"Failed to save image {path}")
+        raise OSError(f"Failed to save image {path}")
     return path
 
 

@@ -1,3 +1,5 @@
+import os
+
 import cv2
 import numpy as np
 
@@ -11,42 +13,47 @@ def apply_CLAHE(image, clipLimit=0.5, tile=8):
     return cv2.cvtColor(claheMerge, cv2.COLOR_LAB2BGR)
     
 def apply_Gamma(image, gamma):
-    lut = np.clip(255.0 * (np.arange(256)/255.0) ** gamma,0,255).astype(np.uint8)
+    lut = np.clip(255.0 * (np.arange(256, dtype=np.float32) / 255.0) ** gamma,0,255).astype(np.uint8)
     return cv2.LUT(image,lut)
 
-def auto_gamma(image, target=0.45,low=0.4,high=1.0):
-    l_mean = cv2.cvtColor(image,cv2.COLOR_BGR2LAB)[:,:,0].mean()/255.0
-    l_mean = float(np.clip(l_mean, 1e-3, 0.999))
-    return float(np.clip(np.log(target)/np.log(l_mean), low, high))
+def auto_gamma(image, target=0.5, low=0.1, high=10.0):
+    mean_luminance = float(cv2.cvtColor(image, cv2.COLOR_BGR2GRAY).mean(dtype=np.float64) / 255.0)
+    mean_luminance = float(np.clip(mean_luminance, 1 / 255, 254 / 255))
+    gamma = np.log(target) / np.log(mean_luminance)
+    return float(np.clip(gamma, low, high))
 
 def denoise(image, method="median"):
-
     if method == "median":
         return cv2.medianBlur(image,3)
     if method == "bilateral":
         return cv2.bilateralFilter(image, d=7,sigmaColor=40,sigmaSpace=7)
     if method == "nlmeans":
-        return cv2.fastNlMeansDenoisingColored(image,None,10,10,7,21) 
-    if method == None:
+        return cv2.fastNlMeansDenoisingColored(image,None,10,10,7,19) 
+    if method is None:
         return image
-    else: 
-        print("enter either medain or bilateral")
+    raise ValueError(f"Unsupported denoising method: {method}")
 
-def grey_world(image, epsilon=1e-6):
-    image32 = image.astype(np.float32)/255.0
-    means = np.mean(image, axis=(0,1))
-    overall = np.mean(means)
+# def sharpen(image, strength=1.0, sigma=1.0):
+#     blurred = cv2.GaussianBlur(image, (0, 0), sigma)
+#     return cv2.addWeighted(image, 1.0 + strength, blurred, -strength, 0)
 
-    if overall < epsilon:
-        return image
-    gains = overall/np.maximum(means, epsilon)
-    whiteBalanced = image32* gains.reshape(1,1,3)
-    return np.clip(whiteBalanced*255.0,0.0,255.0).round().astype(np.uint8)
 
-def redBoost(image, factor=1.25, minSat=50):
-    hsv = cv2.cvtColor(image, cv2.COLOR_BGR2HSV)
-    h,s,v = cv2.split(hsv)
-    red = ((h<=10) | (h>=160)) & (s>= minSat)
-    s = s.astype(np.float32)
-    s[red] = np.clip(s[red] * factor, 0,255)
-    return cv2.cvtColor(cv2.merge((h,s.astype(np.uint8),v)), cv2.COLOR_HSV2BGR)
+def test():
+    project_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    read = os.path.join(project_dir, "converted", "image_converted_95_1.png")
+    image = cv2.imread(read)
+    if image is None:
+        raise FileNotFoundError(f"Could not read test image: {read}")
+    g = apply_Gamma(image, auto_gamma(image))
+    r = denoise(g,"bilateral")
+    
+    
+    cv2.imshow("image",g)
+    cv2.imshow("image2",image)
+    cv2.imshow("g+r",r)
+    cv2.waitKey(0)
+    cv2.destroyAllWindows()
+
+
+if __name__ == "__main__":
+    test()
