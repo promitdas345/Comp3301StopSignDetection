@@ -32,7 +32,7 @@ def detector(bgr):
 
 
 if __name__ == '__main__':
-    img = cv.imread('images/DSC07381.JPG')
+    img = cv.imread('images/sample.jpg')
     boxes = detector(img)
     print(boxes)
 

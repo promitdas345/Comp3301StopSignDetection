@@ -18,12 +18,13 @@ else:
 Groups = ['Day/Clear', 'Day/Windy', 'Day/Rainy', 'Night/Clear', 'Night/Hazy', 'Multi Sign']
 
 
-#with preprocessing
-def preprocessed_clahe():
-    
 #no enhancement
 def none(img):
     return img
+
+# 3 x 3 median filer
+def median(img):
+    return cv.medianBlur(img, 3)
 
 def clahe(img):
     return apply_CLAHE(img, clipLimit=2.0)
@@ -31,7 +32,7 @@ def clahe(img):
 def dcpM(img):
     return dcp(img)[0]
 
-Methods = [none, clahe, dcpM]
+Methods = [none, median, clahe, dcpM]
 rows = []
 for group in Groups:
     for path in glob.glob(f'{ROOT}/{group}/*'):

@@ -1,21 +1,3 @@
-<<<<<<< HEAD
-__pycache__
-annotations
-batch_convert_test_images/unconverted
-converted
-converted2
-images
-preprocessed
-preprocessed2
-test_component
-test_folders
-venv
-annotations.xml
-annotations.zip
-annotations.zip
-mergeAnnotations.py
-converted.zip
-=======
 # Python cache
 __pycache__/
 *.pyc
@@ -40,4 +22,3 @@ report_notes.html
 notes_assets/
 images/Dataset/
 images/DatasetSmall/
->>>>>>> ed9adadfc57b292d1c8f2abfdd2a5c06965ff4de
