@@ -1,15 +1,9 @@
 import cv2 as cv
 import matplotlib.pyplot as plt
-import numpy as np
 
 from colorMask import colorMask
 
 
-# morphological cleanup
-def cleanMask(mask):
-    kernel = np.ones((3,3), np.uint8)
-    cleaned = cv.morphologyEx(mask, cv.MORPH_OPEN, kernel)
-    return cv.morphologyEx(cleaned, cv.MORPH_CLOSE, kernel)
 
 #Checking octagon or not
 def isOctagon(contour):
@@ -21,13 +15,16 @@ def isOctagon(contour):
 
 #Detecting shape
 def detector(bgr):
-    cleaned = cleanMask(colorMask(bgr))
-    contours, _ = cv.findContours(cleaned, cv.RETR_EXTERNAL, cv.CHAIN_APPROX_SIMPLE)
+    mask = colorMask(bgr)
+    contours, _ = cv.findContours(mask, cv.RETR_EXTERNAL, cv.CHAIN_APPROX_SIMPLE)
     
     boxes = []
     for contour in contours:
-        if cv.contourArea(contour) >= 700 and isOctagon(contour):
-            boxes.append(cv.boundingRect(contour))
+        #strecthing a tight outer boundary around the contour so inward edge dents are ignored
+        hull = cv.convexHull(contour)
+        if cv.contourArea(contour) >= 700 and isOctagon(hull):
+            boxes.append(cv.boundingRect(hull))
+
     return boxes
 
 

@@ -19,7 +19,7 @@ def enhance_image(image, clahe= False, dcpB=False):
     enhanced = sharpen(enhanced)
     
     if clahe != False:
-        enhanced = apply_CLAHE(image, clipLimit=2)
+        enhanced = apply_CLAHE(enhanced, clipLimit=2)
     if dcpB != False:
         enhanced, _, _ = dcp(enhanced)
 
@@ -38,7 +38,7 @@ class PreprocessPipeline:
                 continue
 
             image = resize_image(load_image(source_path))
-            enhanced = enhance_image(image,clahe=False, dcp=True)
+            enhanced = enhance_image(image,clahe=False, dcpB=True)
             output_path = save_image(enhanced,outp=preprocessed_dir,
                 out_name=os.path.splitext(image_name)[0] + "_preprocessed",
                 out_format="png",

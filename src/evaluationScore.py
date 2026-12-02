@@ -24,26 +24,19 @@ Groups = ['Day/Clear', 'Day/Windy', 'Day/Rainy', 'Night/Clear', 'Night/Hazy', 'M
 def none(img):
     return img
 
-# 3 x 3 median filer
-def median(img):
-    return cv.medianBlur(img, 3)
+
 
 def clahe(img):
-    return apply_CLAHE(img, clipLimit=2.0)
-
+    return enhance_image(img, True, dcpB=False)
 def dcpM(img):
-    return dcp(img)[0]
+    return enhance_image(img, clahe=False, dcpB=True)
 def preprocess(img):
-    return enhance_image(img, useDcp = True)
-def gamma(img):
-    return apply_Gamma(img, auto_gamma(img))
+    return enhance_image(img, clahe=False,dcpB=False)
+def dcp_clahe_enhanced(img):
+    return enhance_image(img,clahe=True,dcpB=True)
 
-def bilateral(img):
-    return denoise(img, method='bilateral')
 
-def sharpened(img):
-    return sharpen(img)
-Methods = [none, median,clahe, dcpM,  preprocess, gamma, bilateral, sharpened]
+Methods = [none, clahe, dcpM,  preprocess, dcp_clahe_enhanced]
 rows = []
 for group in Groups:
     for path in glob.glob(f'{ROOT}/{group}/*'):
