@@ -3,8 +3,8 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 #Picking  two ranges for red.
-LOW = (np.array([0, 80, 70]), np.array([10, 255, 255]))
-HIGH = (np.array([160, 80, 70]), np.array([179, 255, 255]))
+LOW = (np.array([0, 80, 50]), np.array([10, 255, 255]))
+HIGH = (np.array([160, 80, 50]), np.array([179, 255, 255]))
 
 def colorMask(bgr):
     hsv = cv.cvtColor(bgr, cv.COLOR_BGR2HSV)

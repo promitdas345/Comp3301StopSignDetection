@@ -6,10 +6,12 @@ from colorMask import colorMask
 
 
 #Checking octagon or not
-def isOctagon(contour):
-    perimeter = cv.arcLength(contour, True)
-    approx = cv.approxPolyDP(contour, 0.02 * perimeter, True)
-    return len(approx) == 8
+def isOctagon(hull):
+    perimeter = cv.arcLength(hull, True)
+    approx = cv.approxPolyDP(hull, 0.02 * perimeter, True)
+
+    fill = cv.contourArea(approx)/cv.contourArea(hull)
+    return len(approx) == 8 and fill >= 0.95
 
 
 

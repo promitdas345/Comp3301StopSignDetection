@@ -16,7 +16,7 @@ for i in range(len(lab)):
     #percent of the sign's pixels that pass each rule of the red mask
     hue = ((H<=10)|(H>=160)).mean()*100
     sat = (S>=80).mean() * 100
-    val = (V>=70).mean()* 100
+    val = (V>=50).mean()* 100
     rows.append([group, round(hue), round(sat), round(val)])
 
 
