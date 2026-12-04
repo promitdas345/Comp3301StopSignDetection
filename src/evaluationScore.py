@@ -3,8 +3,7 @@ import cv2 as cv
 import pandas as pd
 from shapeDetector import detector
 sys.path.append('preprocess')
-from enhancement import apply_CLAHE, apply_Gamma, auto_gamma, denoise, sharpen
-from preprocess import enhance_image
+from enhancement import apply_CLAHE
 
 
 from darkChannelPrior import dcp
@@ -24,19 +23,16 @@ Groups = ['Day/Clear', 'Day/Windy', 'Day/Rainy', 'Night/Clear', 'Night/Hazy', 'M
 def none(img):
     return img
 
-
+def median(img):
+    return cv.medianBlur(img, 3)
 
 def clahe(img):
-    return enhance_image(img, True, dcpB=False)
-def dcpM(img):
-    return enhance_image(img, clahe=False, dcpB=True)
-def preprocess(img):
-    return enhance_image(img, clahe=False,dcpB=False)
-def dcp_clahe_enhanced(img):
-    return enhance_image(img,clahe=True,dcpB=True)
+    return apply_CLAHE(img, clipLimit=2.0)
 
+def dcpOnly(img):
+    return dcp(img)[0]
 
-Methods = [none, clahe, dcpM,  preprocess, dcp_clahe_enhanced]
+Methods = [none, median, clahe, dcpOnly]
 rows = []
 for group in Groups:
     for path in glob.glob(f'{ROOT}/{group}/*'):

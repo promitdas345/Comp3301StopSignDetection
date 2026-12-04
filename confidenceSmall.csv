@@ -1,31 +1,25 @@
 group,method,f1_low,f1_high
-Day/Clear,clahe,0.514,0.82
-Day/Clear,dcpM,0.444,0.778
-Day/Clear,dcp_clahe_enhanced,0.476,0.806
+Day/Clear,clahe,0.585,0.868
+Day/Clear,dcpOnly,0.605,0.88
+Day/Clear,median,0.605,0.894
 Day/Clear,none,0.596,0.889
-Day/Clear,preprocess,0.541,0.863
-Day/Rainy,clahe,0.0,0.727
-Day/Rainy,dcpM,0.0,0.667
-Day/Rainy,dcp_clahe_enhanced,0.0,0.6
+Day/Rainy,clahe,0.0,0.8
+Day/Rainy,dcpOnly,0.0,0.667
+Day/Rainy,median,0.0,0.615
 Day/Rainy,none,0.0,0.8
-Day/Rainy,preprocess,0.0,0.667
-Day/Windy,clahe,0.684,0.886
-Day/Windy,dcpM,0.622,0.843
-Day/Windy,dcp_clahe_enhanced,0.682,0.878
+Day/Windy,clahe,0.696,0.9
+Day/Windy,dcpOnly,0.708,0.889
+Day/Windy,median,0.587,0.804
 Day/Windy,none,0.696,0.9
-Day/Windy,preprocess,0.656,0.873
 Multi Sign,clahe,0.154,0.947
-Multi Sign,dcpM,0.154,0.842
-Multi Sign,dcp_clahe_enhanced,0.154,0.947
+Multi Sign,dcpOnly,0.154,0.947
+Multi Sign,median,0.0,0.667
 Multi Sign,none,0.154,0.947
-Multi Sign,preprocess,0.143,0.9
-Night/Clear,clahe,0.414,0.757
-Night/Clear,dcpM,0.27,0.698
-Night/Clear,dcp_clahe_enhanced,0.303,0.711
+Night/Clear,clahe,0.25,0.684
+Night/Clear,dcpOnly,0.368,0.774
+Night/Clear,median,0.258,0.667
 Night/Clear,none,0.348,0.756
-Night/Clear,preprocess,0.182,0.6
-Night/Hazy,clahe,0.0,0.429
-Night/Hazy,dcpM,0.0,0.429
-Night/Hazy,dcp_clahe_enhanced,0.0,0.429
+Night/Hazy,clahe,0.0,0.556
+Night/Hazy,dcpOnly,0.0,0.429
+Night/Hazy,median,0.0,0.429
 Night/Hazy,none,0.0,0.429
-Night/Hazy,preprocess,0.0,0.4

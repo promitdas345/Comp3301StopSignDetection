@@ -24,11 +24,11 @@ plt.tight_layout()
 plt.savefig('figures/failure.png',dpi =200)
 
 #3: example photos, green = label, red = detector box
-det  = pd.read_csv('detections.csv')
-lab = pd.read_csv('labels/labels.csv')
+det  = pd.read_csv('detectionsSmall.csv')                     
+lab = pd.read_csv('labels/labelsSmall.csv')                   
 
-for group, file, method in [('Day/Clear', 'DSC07441.JPG', 'dcpM'), ('Night/Hazy', 'DSC07506.jpg', 'none')]:
-    img = cv.imread(f'images/Dataset/{group}/{file}')
+for group, file, method in [('Night/Clear', 'DSC07378.png', 'dcpOnly'), ('Night/Clear', 'DSC07379.png', 'dcpOnly'), ('Night/Hazy', 'DSC07506.png', 'none')]: 
+    img = cv.imread(f'images/DatasetSmall/{group}/{file}')
     for _, r in lab[lab['file']== file].iterrows():
         cv.rectangle(img, (r['x'], r['y']), (r['x']+ r['w'], r['y']+r['h']), (0, 200, 0), 15)
     boxes = eval(det[(det['file'] == file) & (det['method']==method)]['boxes'].item())
