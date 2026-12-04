@@ -1,5 +1,5 @@
 import cv2 as cv
-import matplotlib.pyplot as plt
+
 
 from colorMask import colorMask
 
@@ -28,14 +28,3 @@ def detector(bgr):
 
     return boxes
 
-if __name__ == '__main__':
-    img = cv.imread('images/sample.jpg')
-    boxes = detector(img)
-    print(boxes)
-
-    rgb = cv.cvtColor(img, cv.COLOR_BGR2RGB)
-    for x, y, w, h in boxes:
-        cv.rectangle(rgb, (x, y), (x + w, y + h), (0, 255, 0), 10)
-    plt.imshow(rgb)
-    plt.axis('off')
-    plt.show()
